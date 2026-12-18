@@ -1,12 +1,39 @@
 {
-  "generatedAt": "2026-11-25T03:42:51.025Z",
+  "generatedAt": "2026-12-18T14:18:59.885Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
-    "scanned": 9,
-    "rejectedBroken": 2,
-    "matchedCatalog": 0,
-    "dealsFound": 0
+    "scanned": 12,
+    "rejectedBroken": 1,
+    "matchedCatalog": 1,
+    "dealsFound": 1
   },
-  "deals": []
+  "deals": [
+    {
+      "id": "1137393182437002",
+      "title": "Rancilio Silvia V1 – Upgraded Espresso Machine",
+      "askPriceAUD": 400,
+      "location": "Sydney, Australia",
+      "url": "https://www.facebook.com/marketplace/item/1137393182437002",
+      "image": "",
+      "description": "",
+      "postedAt": "2026-12-18T14:18:59.872Z",
+      "catalogId": "rancilio-silvia",
+      "category": "coffee",
+      "subCategory": "espresso_machine",
+      "brand": "Rancilio",
+      "model": "Silvia (V3–V6)",
+      "resaleLowAUD": 600,
+      "resaleMedianAUD": 750,
+      "resaleHighAUD": 950,
+      "netProfitAUD": 350,
+      "profitPct": 88,
+      "tier": "50%+",
+      "liquidity": "high",
+      "demandScore": 9,
+      "maxBuyFor30Pct": 576,
+      "maxBuyFor50Pct": 500,
+      "notes": "Cult classic 58mm single boiler; holds value extremely well in AU."
+    }
+  ]
 }
