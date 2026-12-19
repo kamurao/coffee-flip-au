@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T13:31:22.390Z",
+  "generatedAt": "2026-12-19T23:24:59.344Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
     "scanned": 9,
-    "rejectedBroken": 1,
+    "rejectedBroken": 2,
     "matchedCatalog": 1,
     "dealsFound": 1
   },
@@ -17,7 +17,7 @@
       "url": "https://www.facebook.com/marketplace/item/1074934175613334",
       "image": "",
       "description": "",
-      "postedAt": "2026-12-19T13:31:22.382Z",
+      "postedAt": "2026-12-19T23:24:59.333Z",
       "catalogId": "mazzer-mini",
       "category": "coffee",
       "subCategory": "grinder",
