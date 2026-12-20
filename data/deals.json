@@ -1,12 +1,39 @@
 {
-  "generatedAt": "2026-12-20T13:42:05.792Z",
+  "generatedAt": "2026-12-20T23:47:53.323Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
     "scanned": 12,
-    "rejectedBroken": 0,
-    "matchedCatalog": 0,
-    "dealsFound": 0
+    "rejectedBroken": 2,
+    "matchedCatalog": 1,
+    "dealsFound": 1
   },
-  "deals": []
+  "deals": [
+    {
+      "id": "1192622250084252",
+      "title": "Breville Barista Touch Sea Salt coffee machine",
+      "askPriceAUD": 500,
+      "location": "Sydney, Australia",
+      "url": "https://www.facebook.com/marketplace/item/1192622250084252",
+      "image": "",
+      "description": "",
+      "postedAt": "2026-12-20T23:47:53.311Z",
+      "catalogId": "breville-bes880",
+      "category": "coffee",
+      "subCategory": "espresso_machine",
+      "brand": "Breville",
+      "model": "Barista Touch (BES880)",
+      "resaleLowAUD": 650,
+      "resaleMedianAUD": 780,
+      "resaleHighAUD": 950,
+      "netProfitAUD": 280,
+      "profitPct": 56,
+      "tier": "50%+",
+      "liquidity": "high",
+      "demandScore": 8,
+      "maxBuyFor30Pct": 600,
+      "maxBuyFor50Pct": 520,
+      "notes": "Touchscreen + auto milk; strong mainstream buyer demand."
+    }
+  ]
 }
