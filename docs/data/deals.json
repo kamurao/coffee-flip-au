@@ -1,65 +1,12 @@
 {
-  "generatedAt": "2026-12-21T17:08:22.453Z",
+  "generatedAt": "2026-12-22T02:21:48.028Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
-    "scanned": 12,
-    "rejectedBroken": 1,
-    "matchedCatalog": 2,
-    "dealsFound": 2
+    "scanned": 5,
+    "rejectedBroken": 2,
+    "matchedCatalog": 0,
+    "dealsFound": 0
   },
-  "deals": [
-    {
-      "id": "1137393182437002",
-      "title": "Rancilio Silvia V1 – Upgraded Espresso Machine",
-      "askPriceAUD": 400,
-      "location": "Sydney, Australia",
-      "url": "https://www.facebook.com/marketplace/item/1137393182437002",
-      "image": "",
-      "description": "",
-      "postedAt": "2026-12-21T17:08:22.444Z",
-      "catalogId": "rancilio-silvia",
-      "category": "coffee",
-      "subCategory": "espresso_machine",
-      "brand": "Rancilio",
-      "model": "Silvia (V3–V6)",
-      "resaleLowAUD": 600,
-      "resaleMedianAUD": 750,
-      "resaleHighAUD": 950,
-      "netProfitAUD": 350,
-      "profitPct": 88,
-      "tier": "50%+",
-      "liquidity": "high",
-      "demandScore": 9,
-      "maxBuyFor30Pct": 576,
-      "maxBuyFor50Pct": 500,
-      "notes": "Cult classic 58mm single boiler; holds value extremely well in AU."
-    },
-    {
-      "id": "30606794222258946",
-      "title": "Rancilio Silvia barista coffee machine",
-      "askPriceAUD": 500,
-      "location": "Sydney, Australia",
-      "url": "https://www.facebook.com/marketplace/item/30606794222258946",
-      "image": "",
-      "description": "",
-      "postedAt": "2026-12-21T17:08:22.444Z",
-      "catalogId": "rancilio-silvia",
-      "category": "coffee",
-      "subCategory": "espresso_machine",
-      "brand": "Rancilio",
-      "model": "Silvia (V3–V6)",
-      "resaleLowAUD": 600,
-      "resaleMedianAUD": 750,
-      "resaleHighAUD": 950,
-      "netProfitAUD": 250,
-      "profitPct": 50,
-      "tier": "50%+",
-      "liquidity": "high",
-      "demandScore": 9,
-      "maxBuyFor30Pct": 576,
-      "maxBuyFor50Pct": 500,
-      "notes": "Cult classic 58mm single boiler; holds value extremely well in AU."
-    }
-  ]
+  "deals": []
 }
