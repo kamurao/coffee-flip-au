@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T02:21:48.028Z",
+  "generatedAt": "2026-12-22T15:16:44.479Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
-    "scanned": 5,
+    "scanned": 9,
     "rejectedBroken": 2,
     "matchedCatalog": 0,
     "dealsFound": 0
