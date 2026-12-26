@@ -1,12 +1,65 @@
 {
-  "generatedAt": "2026-12-25T15:06:26.965Z",
+  "generatedAt": "2026-12-26T00:30:37.578Z",
   "location": "Blacktown / Sydney, NSW",
   "mode": "live",
   "stats": {
-    "scanned": 8,
+    "scanned": 5,
     "rejectedBroken": 1,
-    "matchedCatalog": 0,
-    "dealsFound": 0
+    "matchedCatalog": 2,
+    "dealsFound": 2
   },
-  "deals": []
+  "deals": [
+    {
+      "id": "1941186600592783",
+      "title": "Mazzer Mini Manual Doser Espresso Coffee Grinder – Made in Italy",
+      "askPriceAUD": 300,
+      "location": "Sydney, Australia",
+      "url": "https://www.facebook.com/marketplace/item/1941186600592783",
+      "image": "",
+      "description": "",
+      "postedAt": "2026-12-26T00:30:37.570Z",
+      "catalogId": "mazzer-mini",
+      "category": "coffee",
+      "subCategory": "grinder",
+      "brand": "Mazzer",
+      "model": "Mazzer Mini / Super Jolly",
+      "resaleLowAUD": 420,
+      "resaleMedianAUD": 550,
+      "resaleHighAUD": 700,
+      "netProfitAUD": 250,
+      "profitPct": 83,
+      "tier": "50%+",
+      "liquidity": "medium",
+      "demandScore": 7,
+      "maxBuyFor30Pct": 423,
+      "maxBuyFor50Pct": 366,
+      "notes": "Built like a tank; check burr wear."
+    },
+    {
+      "id": "1074934175613334",
+      "title": "Mazzer Mini Manual - Coffee Grinder",
+      "askPriceAUD": 350,
+      "location": "Sydney, Australia",
+      "url": "https://www.facebook.com/marketplace/item/1074934175613334",
+      "image": "",
+      "description": "",
+      "postedAt": "2026-12-26T00:30:37.570Z",
+      "catalogId": "mazzer-mini",
+      "category": "coffee",
+      "subCategory": "grinder",
+      "brand": "Mazzer",
+      "model": "Mazzer Mini / Super Jolly",
+      "resaleLowAUD": 420,
+      "resaleMedianAUD": 550,
+      "resaleHighAUD": 700,
+      "netProfitAUD": 200,
+      "profitPct": 57,
+      "tier": "50%+",
+      "liquidity": "medium",
+      "demandScore": 7,
+      "maxBuyFor30Pct": 423,
+      "maxBuyFor50Pct": 366,
+      "notes": "Built like a tank; check burr wear."
+    }
+  ]
 }
